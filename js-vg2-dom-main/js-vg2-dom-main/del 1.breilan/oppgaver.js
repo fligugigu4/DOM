@@ -103,7 +103,14 @@ infoElement.style.backgroundColor = "black";
 //
 // Sjekk: Konsollen viser «Du klikket på knappen!» ved hvert klikk.
 
-const Knapp = document.getElementById("KommerKnapp")
+const Knapp = document.getElementById("fargeKnapp")
+
+Knapp.addEventListener("click", myfunction)
+
+function myfunction () {
+    console.log("I've been clicked!")
+    tittel.style.color = "red"
+}
 
 // ---------- Oppgave 5: Klikk som endrer siden ----------
 // Her setter du sammen oppgave 3 og 4.
@@ -134,7 +141,17 @@ const Knapp = document.getElementById("KommerKnapp")
 //
 // Sjekk: Tre klikk gir «3 har sagt at de kommer.»
 
+let antall = 0
 
+const kommerKnapp = document.getElementById("kommerKnapp")
+const antallDeltakere = document.getElementById("antallDeltakere")
+
+kommerKnapp.addEventListener("click", minefunction)
+
+function minefunction () {
+    antall = antall + 1;
+    antallDeltakere.textContent = antall
+}
 
 // ---------- Oppgave 7: Lese det brukeren skriver ----------
 // Byggekloss: felt.value
