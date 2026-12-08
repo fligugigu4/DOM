@@ -45,7 +45,7 @@ const tittel = document.getElementById("tittel")
 
 console.log(tittel)
 
-let infoElement = document.getElementById("info")
+const infoElement = document.getElementById("info")
 
 console.log(infoElement)
 
@@ -70,8 +70,8 @@ console.log(infoElement)
 //
 // Sjekk: Overskriften viser «BreiLAN», og under står teksten om LAN-partyet.
 
-tekst = element.textcon
-
+tittel.textContent = navn
+infoElement.textContent = info
 
 
 // ---------- Oppgave 3: Endre utseende ----------
@@ -85,7 +85,8 @@ tekst = element.textcon
 // a) Gi tittel en farge.
 // b) Gi infoElement en bakgrunnsfarge.
 
-
+tittel.style.color = "green";
+infoElement.style.backgroundColor = "black";
 
 // ---------- Oppgave 4: Reagere på et klikk ----------
 // Byggekloss: addEventListener("click", function () { ... })
@@ -102,6 +103,7 @@ tekst = element.textcon
 //
 // Sjekk: Konsollen viser «Du klikket på knappen!» ved hvert klikk.
 
+const Knapp = document.getElementById("KommerKnapp")
 
 // ---------- Oppgave 5: Klikk som endrer siden ----------
 // Her setter du sammen oppgave 3 og 4.
