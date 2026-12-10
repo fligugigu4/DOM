@@ -239,8 +239,19 @@ const spillListe = document.getElementById("spill")
 //
 // Sjekk: Siden viser fem spill, fire lag og «4 lag er påmeldt».
 
+const team = document.getElementById("antallLag")
+
 for (let i = 0; i < spill.length; i++) {
     const li = document.createElement("li")
     li.textContent = spill[i]
     spillListe.appendChild(li)
+}
+
+
+
+for (let i = 0; i < lag.length; i++) {
+    const li = document.createElement("li")
+    li.textContent = lag[i]
+
+    team.appendChild(li)
 }
