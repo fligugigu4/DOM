@@ -166,8 +166,20 @@ function minefunction () {
 // c) Vis «Velkommen til BreiLAN, Sara!» i hilsen, med navnet brukeren skrev.
 //    Hint: "Velkommen til BreiLAN, " + navnFelt.value + "!"
 
+const navnFelt = document.getElementById("navnFelt")
+const hilsKnapp = document.getElementById("hilsKnapp")
+const hilsen = document.getElementById("hilsen")
 
+hilsKnapp.addEventListener("click", fucktion)
+function fucktion () {
 
+    if (navnFelt.value === "") {
+        hilsen.textContent = ("Skriv navnet ditt først.")
+    }
+    else {
+        hilsen.textContent = ("Velkommen til BreiLan, " + navnFelt.value + "!")
+    }
+}
 // ---------- Oppgave 8: Sjekk det brukeren skriver ----------
 // Her bruker du if sammen med .value. "Value" henter inn verdien fra tekstfeltet
 //
@@ -200,8 +212,15 @@ function minefunction () {
 // b) Legg til «Minecraft» i lista, som i eksempelet.
 // c) Legg til «Rocket League» på samme måte.
 
+const spillListe = document.getElementById("spill")
+// const li = document.createElement("li")
+// const li2 = document.createElement("li")
 
+// li.textContent = "Minecraft"
+// spillListe.appendChild(li)
 
+// li2.textContent = "Rocket League"
+// spillListe.appendChild(li2)
 
 // ---------- Oppgave 10: Lister med en løkke ----------
 // Her setter du sammen oppgave 9 og for-løkken. Løkka lager ett <li> per spill.
@@ -220,4 +239,8 @@ function minefunction () {
 //
 // Sjekk: Siden viser fem spill, fire lag og «4 lag er påmeldt».
 
-
+for (let i = 0; i < spill.length; i++) {
+    const li = document.createElement("li")
+    li.textContent = spill[i]
+    spillListe.appendChild(li)
+}
